@@ -6,8 +6,8 @@ Current Commands
 +-----------------------+--------------------------------------------------+----------------------------+
 | Commands and aliases  | Description                                      | Usage                      |
 +=======================+==================================================+============================+
-| ``n!help`` ``n!h``    | Shows a help for a single                        | ``n!h [command]``, ``n!h`` |
-|                       | command or help info.                            |                            |
+| ``n!help`` ``n!h``    | Shows a help for a single command or for more    | ``n!h [command]``, ``n!h`` |
+|                       | information about Anzu.                          |                            |
 +-----------------------+--------------------------------------------------+----------------------------+
 | ``n!about``           | Gets stats and information about                 | ``n!about``                |
 |                       | Anzu.                                            |                            |
