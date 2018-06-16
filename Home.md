@@ -12,21 +12,11 @@ She has a lot of functions and settings to personalize Anzu to your likings.
 
 There are a lot of command that you can use, and they can be quite confusing if you never used a discord bot before.
 If you wanna know more about to use and setup Anzu? Make sure to check out the documentations.
-You can find the documentations [here](https://www.noella.moe/docs)
+You can find the documentations [here](https://github.com/kawaaii/Anzu-Futaba/wiki/)
 
 ### Setup
 
-Packages to install:
-
-- discord.js
-- request
-- mysql
-- weeb.js
-- ffmpeg-binaries
-- node-opus
-- listenmoe.js
-
-Install with: npm install <name>
+-- empty
 
 ### Requested Features
 
