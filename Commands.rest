@@ -6,18 +6,18 @@ Current Commands
 +-----------------------+--------------------------------------------------+----------------------------+
 | Commands and aliases  | Description                                      | Usage                      |
 +=======================+==================================================+============================+
-| ``n!help`` ``n!h``    | Shows a help for a single command or for more    | ``n!h [command]``, ``n!h`` |
+| ``n!help`` ``n!h``    | Shows a help for a single command or for more    | ``n!h <command>``          |
 |                       | information about Anzu.                          |                            |
 +-----------------------+--------------------------------------------------+----------------------------+
 | ``n!about``           | Gather information about Anzu such as Up-time    | ``n!about``                |
 |                       | and other system information.                    |                            |
 +-----------------------+--------------------------------------------------+----------------------------+
-| ``n!feedback``        | Sent the developers your feedback through Discord| ``n!feedback [message]``   |
-| ``n!ctdev``           | (Only use this for serious feedback)             |                            |
+| ``n!feedback``        | Sent the developers your feedback through Discord| ``n!feedback <message>``   |
+|                       | (Only use this for serious feedback)             |                            |
 +-----------------------+--------------------------------------------------+----------------------------+
-| ``n!invite``          | Request for an url to invite                     | ``n!invite``               |
-|                       | Noella to your server.                           |                            |
+| ``n!invite``          | Request for an invite URL to invite Anzu to your | ``n!invite``               |
+|                       | your own Discord Guild.                          |                            |
 +-----------------------+--------------------------------------------------+----------------------------+
-| ``n!discord``         | Request for an url to the                        | ``n!discord``              |
-|                       | developers Discord.                              |                            |
+| ``n!discord``         | Request for an invite to the official developers | ``n!discord``              |
+|                       | Discord Guild.                                   |                            |
 +-----------------------+--------------------------------------------------+----------------------------+
