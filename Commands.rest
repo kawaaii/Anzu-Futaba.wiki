@@ -12,8 +12,8 @@ Current Commands
 | ``n!about``           | Gather information about Anzu such as Up-time    | ``n!about``                |
 |                       | and other system information.                    |                            |
 +-----------------------+--------------------------------------------------+----------------------------+
-| ``n!feedback``        | Sent the developers a                            | ``n!feedback [message]``   |
-| ``n!ctdev``           | personal message.                                |                            |
+| ``n!feedback``        | Sent the developers your feedback through Discord| ``n!feedback [message]``   |
+| ``n!ctdev``           | (Only use this for serious feedback)             |                            |
 +-----------------------+--------------------------------------------------+----------------------------+
 | ``n!invite``          | Request for an url to invite                     | ``n!invite``               |
 |                       | Noella to your server.                           |                            |
