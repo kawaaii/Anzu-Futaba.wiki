@@ -19,6 +19,7 @@ You can find the documentations [here](https://github.com/kawaaii/Anzu-Futaba/wi
 To setup Anzu, you need to make sure you have the required permissions in the Discord Guild
 where you wanna invite Anzu.
 The required permissions are: `Manage Guild` or `Administrator`
+If you're sure you have those permissions, you can head over to [here](https://discordapp.com/oauth2/authorize?client_id=357852849029513216&permissions=268815447&scope=bot) to invite Anzu
 
 ### Requested Features
 
