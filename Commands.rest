@@ -9,8 +9,8 @@ Current Commands
 | ``n!help`` ``n!h``    | Shows a help for a single command or for more    | ``n!h [command]``, ``n!h`` |
 |                       | information about Anzu.                          |                            |
 +-----------------------+--------------------------------------------------+----------------------------+
-| ``n!about``           | Gets stats and information about                 | ``n!about``                |
-|                       | Anzu.                                            |                            |
+| ``n!about``           | Gather information about Anzu such as Up-time    | ``n!about``                |
+|                       | and other system information.                    |                            |
 +-----------------------+--------------------------------------------------+----------------------------+
 | ``n!feedback``        | Sent the developers a                            | ``n!feedback [message]``   |
 | ``n!ctdev``           | personal message.                                |                            |
