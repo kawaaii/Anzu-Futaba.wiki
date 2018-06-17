@@ -1,7 +1,7 @@
 「Support/Information Commands」
 -------------------------------
 +-----------------------+--------------------------------------------------+----------------------------+
-| Commands and aliases  | Description                                      | Usage                      |
+| Aliases               | Description                                      | Usage                      |
 +=======================+==================================================+============================+
 | ``n!help`` ``n!h``    | Shows a help for a single command or for more    | ``n!h <command>``          |
 |                       | information about Anzu.                          |                            |
@@ -22,7 +22,7 @@
 「LISTEN.moe Radio」
 -------------------------------
 +-----------------------+--------------------------------------------------+----------------------------+
-| Commands and aliases  | Description                                      | Usage                      |
+| Aliases               | Description                                      | Usage                      |
 +=======================+==================================================+============================+
 | ``n!listen``,         | Wanna listen to LISTEN.moe radio? Join a voice   | ``n!listen``               |
 | ``n!join``            | channel, and then run this command.              |                            |
