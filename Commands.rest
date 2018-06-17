@@ -27,6 +27,12 @@
 | ``n!neko``,           | You're in the mood for some cat-girls? Make sure | ``n!neko``,                |
 | ``n!nekos``           | to checkout this command.                        |                            |
 +-----------------------+--------------------------------------------------+----------------------------+
+| ``n!cat``, ``n!cats`` | You like to see some kawaii kitty cats? Than     | ``n!cat``                  |
+|                       | make sure you try this command out.              |                            |
++-----------------------+--------------------------------------------------+----------------------------+
+| ``n!dog``, ``n!dogs`` | You're more a dog type of person, and you like   | ``n!dog``                  |
+|                       | to see some kawaii dogs? try this command than.  |                            |
++-----------------------+--------------------------------------------------+----------------------------+
 
 「LISTEN.moe Radio」
 -------------------------------
