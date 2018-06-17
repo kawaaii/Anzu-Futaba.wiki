@@ -37,7 +37,7 @@ See also the list of [Team Members](https://www.kawaaii.moe/anzu/) who participa
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details
+This project is licensed under the MIT License - see the [LICENSE](https://github.com/kawaaii/Anzu-Futaba/blob/master/LICENSE) file for details
 
 ## Requested Features
 
