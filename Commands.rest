@@ -24,8 +24,8 @@
 +-----------------------+--------------------------------------------------+----------------------------+
 | Aliases               | Description                                      | Usage                      |
 +=======================+==================================================+============================+
-| ``n!avatar``,         | Enlarge your avatar or that from someone else.   | ``n!avatar``,              |
-| ``n!pfp``             |                                                  | ``n!avatar <@mention>``    |
+| ``n!avatar``,         | Enlarge your avatar or that from someone else.   | ``n!avatar <@mention>``    |
+| ``n!pfp``             |                                                  |                            |
 +-----------------------+--------------------------------------------------+----------------------------+
 | ``n!guildicon``       | Enlarge the guild icon of the current guild.     | ``n!guildicon``            |
 | ``n!gicon``           |                                                  |                            |
@@ -63,7 +63,7 @@
 +-----------------------+--------------------------------------------------+----------------------------+
 | Aliases               | Description                                      | Usage                      |
 +=======================+==================================================+============================+
-| ``n!hentai``,         | Show random images from ``Konachan``, or search  | ``n!hentai``,              |
-| ``n!konachan``        | between tags (explicit).                         | ``n!hentai <tags>``        |
+| ``n!hentai``,         | Show random images from ``Konachan``, or search  | ``n!hentai <tags>``        |
+| ``n!konachan``        | between tags (explicit).                         |                            |
 | ``n!kona``            | **(Only allowed in NSFW flagged channels.)**     |                            |
 +-----------------------+--------------------------------------------------+----------------------------+
