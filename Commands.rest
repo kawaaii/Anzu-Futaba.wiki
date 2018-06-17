@@ -27,9 +27,9 @@ Current Commands
 +-----------------------+--------------------------------------------------+----------------------------+
 | Commands and aliases  | Description                                      | Usage                      |
 +=======================+==================================================+============================+
-| `n!listen`, `n!join`  | Wanna listen to LISTEN.moe radio? Join a voice   | `n!listen`                 |
-|                       | channel, and then run this command.              |                            |
+| ``n!listen``,         | Wanna listen to LISTEN.moe radio? Join a voice   | ``n!listen``               |
+| ``n!join``            | channel, and then run this command.              |                            |
 +-----------------------+--------------------------------------------------+----------------------------+
-| `n!nowplaying`,       | To see the current playing song on LISTEN.moe    | `n!nowplaying`             |
-| `n!np`                | execute this command.                            |                            |
+| ``n!nowplaying``,     | To see the current playing song on LISTEN.moe    | ``n!nowplaying``           |
+| ``n!np``              | execute this command.                            |                            |
 +-----------------------+--------------------------------------------------+----------------------------+
