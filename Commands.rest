@@ -33,6 +33,7 @@
 
 「Fun Commands」
 ---------------
+*No list yet*
 
 「Random Images (safe)」
 -----------------------
@@ -73,3 +74,4 @@
 
 「Administrative Commands」
 --------------------------
+*No list yet*
