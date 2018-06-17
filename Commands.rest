@@ -21,3 +21,15 @@ Current Commands
 | ``n!discord``         | Request for an invite to the official developers | ``n!discord``              |
 |                       | Discord Guild.                                   |                            |
 +-----------------------+--------------------------------------------------+----------------------------+
+
+「LISTEN.moe Radio」
+-------------------------------
++-----------------------+--------------------------------------------------+----------------------------+
+| Commands and aliases  | Description                                      | Usage                      |
++=======================+==================================================+============================+
+| `n!listen`, `n!join`  | Wanna listen to LISTEN.moe radio? Join a voice   | `n!listen`                 |
+|                       | channel, and then run this command.              |                            |
++-----------------------+--------------------------------------------------+----------------------------+
+| `n!nowplaying`,       | To see the current playing song on LISTEN.moe    | `n!nowplaying`             |
+| `n!np`                | execute this command.                            |                            |
++-----------------------+--------------------------------------------------+----------------------------+
