@@ -38,5 +38,5 @@
 +=======================+==================================================+============================+
 | ``n!hentai``,         | Show random images from ``Konachan``, or search  | ``n!hentai``,              |
 | ``n!konachan``        | between tags (explicit).                         | ``n!hentai <tags>``        |
-|                       | **(Only allowed in NSFW flagged channels.)**     |                            |
+| ``n!kona``            | **(Only allowed in NSFW flagged channels.)**     |                            |
 +-----------------------+--------------------------------------------------+----------------------------+
